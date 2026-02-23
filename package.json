@@ -1,0 +1,25 @@
+{
+  "type": "module",
+  "name": "card-news-generator",
+  "version": "1.0.0",
+  "description": "SNS 카드뉴스 자동 생성기 - 주제만 넣으면 완성",
+  "main": "src/generator.js",
+  "bin": {
+    "card-news": "./bin/card-news.js"
+  },
+  "scripts": {
+    "start": "node bin/card-news.js",
+    "dev": "node bin/card-news.js",
+    "web": "node server.js",
+    "web:dev": "PORT=4000 node server.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "fs-extra": "^11.2.0",
+    "ora": "^8.1.1"
+  }
+}
